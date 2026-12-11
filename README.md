@@ -4,7 +4,7 @@ A full-stack QuickCart web application built using modern web technologies.
 
 ## Live Demo
 
- 🚀 Click here to view the live website: https://QuickCart-frontend-rgzb.onrender.com
+ 🚀 Click here to view the live website: https://flipkart-clone-frontend-rgzb.onrender.com
 
 ## Features
 
