@@ -30,7 +30,7 @@ A full-stack QuickCart web application built using modern web technologies.
 
 ## Project Structure
 
-Flipkart-clone/
+QuickCart/
 
 - frontend/
 - backend/
